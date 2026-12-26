@@ -1,6 +1,6 @@
 # Maniac Forums RPG Crawler: Plan
 
-Stand 26.12.2026. Schritt 1 (dieser Plan, Grundriss, Figurenvergleich) liegt vor und wartet auf das Okay von Andreas. Vom Spiel selbst ist noch nichts gebaut.
+Stand 26.12.2026. Schritt 1 ist abgenommen (Figuren wie Bild B). Schritt 2, der Testraum fürs Kampfgefühl, ist spielbar und **wartet auf das Urteil von Andreas**. Vorher wird am Amt nicht gebaut.
 
 ## Worum es geht
 Das Maniac Forums RPG als Dungeon Crawler in Ich-Sicht mit Echtzeitkampf. Story, Dialoge, Humor und Werte kommen aus `maniac-rpg-32`, Erfahrungen und einzelne Bausteine aus `maniac-rpg-3d`. Beide werden nur gelesen. Repo privat, nichts wird veröffentlicht, bevor Andreas es sagt.
@@ -17,7 +17,7 @@ Bild: `bilder/figurenvergleich.png`, zum Selbstansehen `vergleich/index.html?fig
 - **B, neu gezeichnet (72×88 und größer):** Das trägt auch auf zwei Meter. Es ist das Format der großen Mods aus der 32er-Fassung, diese sieben passen also schon.
 - **C, wie B in 640×360:** Figuren und Raum wachsen noch mehr zusammen, kleine Schrift an der Wand wird unleserlich.
 
-Empfehlung: B zeichnen. Die Auflösung wird Teil der Grafikstufe: niedrig wie C, hoch wie B, mittel dazwischen.
+Entschieden am 26.12.2026: B. Die Auflösung wird Teil der Grafikstufe: niedrig wie C, hoch wie B, mittel dazwischen.
 
 ## Kampf, erster Entwurf für den Testraum
 | | Waffe | Stärke | Einwechseln | Spezial (kostet BB) |
@@ -33,6 +33,22 @@ Empfehlung: B zeichnen. Die Auflösung wird Teil der Grafikstufe: niedrig wie C,
 | **Spritpreis-Schreier** | zäh. Der Preis auf seiner Anzeige steigt, solange er lebt, und mit ihm der Schaden | Snatcher |
 
 Regeln: Wechsel sofort. Die Einwechselaktion hat je Person eine Abklingzeit, sonst wäre Dauerwechseln die beste Taktik. Die Porträtleiste zeigt sie an. Wer pausiert, erholt sich langsam. Alle k. o.: zurück zum Lesezeichen.
+
+## Testraum, Stand
+Start mit `./start.sh`. Sechs Wellen, danach Dauerbetrieb. Alle Zahlen stehen in `js/werte.js`.
+
+- **Was gegen wen wirkt** (`gegen` in den Werten): Buchstaben prallen am Schreier fast ab, über das Fass hüpfen Zuckerabgaben halb hinweg, Schall trifft Schwärme am besten. Abweichung von der 32er-Fassung: Der Schreier hält Gebrüll nicht mehr aus, denn er ist Snatchers Gegner.
+- **Gegner halten vor.** Geradeaus weiterlaufen reicht nicht, Haken schlagen schon. Nur ein Formular holt gleichzeitig aus.
+- **Schreier gegen die Wand rennen lassen** macht ihn kurz benommen, dann trifft alles stärker.
+
+Ein Bot spielte alle Wellen auf „normal“, je acht Läufe. Das zeigt, ob es zu schaffen ist und ob Wechseln lohnt, nicht, ob es Spaß macht:
+
+| Spielweise | geübt: geschafft, Zeit, Schaden | ungeübt: geschafft, Zeit, Schaden |
+|---|---|---|
+| wechselt passend | 8 von 8, 68 s, 52 | 8 von 8, 84 s, 139 |
+| nur Newbie | 5 von 8, 86 s, 119 | 4 von 8, 99 s, 225 |
+| nur Pfombo | 7 von 8, 107 s, 264 | 2 von 8, 103 s, 421 |
+| nur Snatcher | 8 von 8, 102 s, 152 | 7 von 8, 106 s, 240 |
 
 ## Das Amt
 Bild: `bilder/grundriss-amt.png`, erzeugt von `werkzeuge/grundriss.mjs`. Acht Orte auf zwei Stockwerken, der Heizungskeller liegt 3 m tiefer unter dem Archiv. Dazu ein Geheimraum.
@@ -63,9 +79,19 @@ Vergleichsraum mit vier Figuren, Surface mit Intel HD 4400, 8 s nach 14 s Aufwä
 
 Das ist ein kleiner Raum ohne Kampf, also nur ein gutes Vorzeichen. Das MacBook Air M5 ist nicht gemessen.
 
+Testraum im vollen Kampf (Welle 6, fünf Gegner, Dauerfeuer, 10 s nach 12 s Aufwärmen, gleicher Rechner, Fenster 1920×1080):
+
+| Stufe | Bild | Mittel | schwächste 1 % |
+|---|---|---|---|
+| hoch | 1920×1080 | 56 | 30 |
+| mittel | 1422×800 | 59 | 30 |
+| niedrig | 853×480 | 59 | 30 |
+
+„Automatisch“ beginnt mit hoch und geht herunter, wenn es dauerhaft ruckelt.
+
 ## Schritte
-1. Plan, Grundriss, Figurenvergleich. **Liegt vor, wartet auf das Okay.**
-2. Testraum fürs Kampfgefühl. Andreas spielt ihn, erst danach geht es weiter.
+1. Plan, Grundriss, Figurenvergleich. Abgenommen.
+2. Testraum fürs Kampfgefühl. **Fertig zum Spielen.** Andreas spielt ihn, erst danach geht es weiter.
 3. Das Amt.
 4. Der Amtsschimmel.
 5. Screenshots und Messwerte.
