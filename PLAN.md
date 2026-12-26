@@ -3,7 +3,7 @@
 Stand 26.12.2026. Schritt 1 ist abgenommen (Figuren wie Bild B). Schritt 2, der Testraum fürs Kampfgefühl, ist spielbar und **wartet auf das Urteil von Andreas**. Vorher wird am Amt nicht gebaut.
 
 ## Worum es geht
-Das Maniac Forums RPG als Dungeon Crawler in Ich-Sicht mit Echtzeitkampf. Story, Dialoge, Humor und Werte kommen aus `maniac-rpg-32`, Erfahrungen und einzelne Bausteine aus `maniac-rpg-3d`. Beide werden nur gelesen. Repo privat, nichts wird veröffentlicht, bevor Andreas es sagt.
+Das Maniac Forums RPG als Dungeon Crawler in Ich-Sicht mit Echtzeitkampf. Story, Dialoge, Humor und Werte kommen aus `maniac-rpg-32`, Erfahrungen und einzelne Bausteine aus `maniac-rpg-3d`. Beide werden nur gelesen. Seit 26.12.2026 auf Wunsch von Andreas öffentlich, damit er testen kann: https://popesick.github.io/maniac-rpg-crawler/
 
 ## Handschrift: drei feste Regeln
 1. **Ein Maßstab für alles.** 48 gemalte Pixel je Meter, für Wände, Böden, Möbel und Figuren. Ausnahmen nur bewusst, etwa für ferne Bosse.
